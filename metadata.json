@@ -1,0 +1,6 @@
+{
+  "name": "DSA Visualizer – Learn Algorithms Visually",
+  "description": "University-level interactive Data Structures and Algorithms visualizer featuring step-by-step animations, live pseudocode tracing, custom inputs, and complexity analysis across 9 CS modules.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

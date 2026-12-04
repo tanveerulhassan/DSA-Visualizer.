@@ -21,23 +21,5 @@ An interactive Data Structures and Algorithms visualizer. Watch sorting, searchi
 | Queue     | enqueue, dequeue (FIFO)                              |
 | Graph     | Breadth-First Search (BFS), Depth-First Search (DFS) |
 
-## Getting Started
 
-### Option 1: Open the standalone file (easiest)
-
-The project ships as a single self-contained file, `dsa-visualizer.html`. It has no dependencies and needs no build step.
-
-1. Download `dsa-visualizer.html`.
-2. Open it in any browser (Chrome, Safari, Firefox, Edge).
-3. On a phone, you can also send the file to yourself and open it from the Files app.
-
-To share it online, drag the file into [Netlify Drop](https://app.netlify.com/drop) to get a public link instantly.
-
-### Option 2: Run the React project locally
-
-Prerequisites: **Node.js** (v18 or newer recommended)
-
-1. Install dependencies:
-   ```bash
-   npm install
 
